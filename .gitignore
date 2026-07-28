@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+*.o
+.env
+*.json
+!tests/**/*.json
+.vscode/
+.idea/
+data/
+*.pt

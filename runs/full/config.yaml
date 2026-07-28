@@ -1,0 +1,39 @@
+data:
+  dataset_path: data/graphs/dataset.pt
+  train_frac: 0.7
+  val_frac: 0.15
+  test_frac: 0.15
+  split_seed: 0
+model:
+  num_layers: 4
+  num_heads: 4
+  node_emb_dim: 128
+  dropout: 0.1
+  z_sem_dim: 96
+  z_opt_dim: 32
+  z_mem_dim: 16
+  use_global_attention: true
+  use_local_gnn: true
+loss:
+  inv_weight: 25.0
+  var_weight: 25.0
+  cov_weight: 1.0
+  repulsion_margin: 1.0
+  repulsion_weight: 10.0
+  cross_cov_weight: 5.0
+  use_repulsion: true
+  use_factorization: true
+  use_disentanglement: true
+train:
+  epochs: 80
+  programs_per_batch: 32
+  lr: 0.001
+  weight_decay: 0.0001
+  warmup_epochs: 5
+  grad_clip: 1.0
+  seed: 0
+  device: cpu
+  out_dir: runs/full
+  tensorboard: true
+  log_every: 20
+  eval_every: 5
